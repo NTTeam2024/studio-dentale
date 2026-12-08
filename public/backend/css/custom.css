@@ -1,0 +1,18 @@
+.countingcard {
+    border: 1px solid #1e293b;
+    padding: 15px;
+    border-radius: 10px;
+    position: relative;
+}
+.counticon {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+}
+.counttext h2 {
+    line-height: 1;
+    margin: 0;
+}
+.unread {
+    font-weight: bold;
+}

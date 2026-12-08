@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /storage/
+Disallow: /wp/
+
+Sitemap: https://studiodentale.org/sitemap.xml
